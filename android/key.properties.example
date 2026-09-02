@@ -1,0 +1,11 @@
+# FreshKeeper - Release Signing Key Properties
+# Copy this file to "key.properties" in the "android/" folder (same folder as build.gradle.kts)
+# NOTE: Never commit "key.properties" or your ".jks" keystore file into public Git repositories!
+
+# Command to generate your upload keystore on Windows / Mac / Linux:
+# keytool -genkey -v -keystore app-release-key.jks -keyalg RSA -keysize 2048 -validity 10000 -alias freshkeeper_key
+
+storePassword=YOUR_STORE_PASSWORD_HERE
+keyPassword=YOUR_KEY_PASSWORD_HERE
+keyAlias=freshkeeper_key
+storeFile=app-release-key.jks
